@@ -1,0 +1,5 @@
+{
+  "name": "Brand Vector Agent",
+  "description": "A RAG-powered Brand Kit Agent that ingests URLs to extract semantic and stylistic brand data for content generation.",
+  "requestFramePermissions": []
+}
